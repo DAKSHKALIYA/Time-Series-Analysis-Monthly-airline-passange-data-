@@ -1,0 +1,2 @@
+# Time-Series-Analysis-Monthly-airline-passange-data-
+✅ Time-Series Manipulation: ● Resampling (resample('Q').mean()) ● Rolling statistics (rolling(window=12).mean()) ✅ Decomposition Techniques: ● Multiplicative vs additive models ● Residual analysis for model diagnostics ✅ Forecasting Methods: ● ARIMA parameter tuning (p,d,q) ● Seasonal differencing  ✅ Performance Evaluation: ● RMSE interpretation 
